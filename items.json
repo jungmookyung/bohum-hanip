@@ -1,5 +1,33 @@
 [
  {
+  "id": "2612111237",
+  "date": "2026-12-11",
+  "cat": "약관",
+  "title": "증권과 약관, 어디를 볼까요",
+  "body": [
+   "보험증권에는 보장 사고 종류와 가입금액이 간략해요.",
+   "사고별 자세한 내용은 보험약관에서 찾아요.",
+   "약관의 담보·보장내용 부분이 지급 사고를 설명해요.",
+   "청구 전에 이 부분부터 읽어 보세요."
+  ],
+  "talk": "증권으로 개요를 보고, 약관으로 확정해요.",
+  "src": [
+   {
+    "name": "금융감독원",
+    "url": "https://fss.or.kr/main/prc/is/sub/is017.jsp?menuNo=900423"
+   },
+   {
+    "name": "금융감독원",
+    "url": "https://www.fss.or.kr/main/prc/is/sub/is012.jsp"
+   },
+   {
+    "name": "보험매일(fins.co.kr) 칼럼",
+    "url": "https://www.fins.co.kr/news/articleView.html?idxno=102084"
+   }
+  ],
+  "month": "2612"
+ },
+ {
   "id": "2612101833",
   "date": "2026-12-10",
   "cat": "청구",
